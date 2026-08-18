@@ -13,61 +13,20 @@
         color: #1e2920;
         background: #f7f8f4;
       }
-
       * { box-sizing: border-box; }
-
-      body {
-        margin: 0;
-        min-height: 100vh;
-        line-height: 1.65;
-      }
-
-      header {
-        padding: 48px 24px 40px;
-        color: #fff;
-        background: #315c35;
-      }
-
-      header div, main, footer {
-        width: min(100%, 760px);
-        margin: 0 auto;
-      }
-
-      h1 {
-        margin: 0 0 8px;
-        font-size: clamp(2rem, 7vw, 3.2rem);
-        line-height: 1.12;
-        letter-spacing: 0;
-      }
-
+      body { margin: 0; min-height: 100vh; line-height: 1.65; }
+      header { padding: 48px 24px 40px; color: #fff; background: #315c35; }
+      header div, main, footer { width: min(100%, 760px); margin: 0 auto; }
+      h1 { margin: 0 0 8px; font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.12; }
       header p { margin: 0; color: #e3eee2; }
-
       main { padding: 40px 24px 56px; }
-
-      h2 {
-        margin: 36px 0 12px;
-        color: #315c35;
-        font-size: 1.35rem;
-        letter-spacing: 0;
-      }
-
+      h2 { margin: 36px 0 12px; color: #315c35; font-size: 1.35rem; }
       p, ul { margin: 0 0 16px; }
       ul { padding-left: 22px; }
       li + li { margin-top: 8px; }
-
       a { color: #275b32; text-underline-offset: 3px; }
-      code {
-        padding: 2px 6px;
-        border-radius: 4px;
-        background: #e8ede5;
-        font-family: inherit;
-      }
-
-      footer {
-        padding: 0 24px 32px;
-        color: #5f695f;
-        font-size: 0.9rem;
-      }
+      code { padding: 2px 6px; border-radius: 4px; background: #e8ede5; font-family: inherit; }
+      footer { padding: 0 24px 32px; color: #5f695f; font-size: 0.9rem; }
     </style>
   </head>
   <body>
@@ -77,36 +36,36 @@
         <p>Politique de confidentialité</p>
       </div>
     </header>
-
     <main>
-      <p><strong>Dernière mise à jour : 27 juin 2026</strong></p>
+      <p><strong>Dernière mise à jour : 18 août 2026</strong></p>
       <p>Pousse permet de suivre des plantes, leurs soins et leurs photos. Cette politique décrit les données utilisées par l’application.</p>
 
       <h2>Données traitées</h2>
       <ul>
-        <li>Adresse e-mail et nom affiché, utilisés pour créer et présenter le compte.</li>
+        <li>Nom affiché, enregistré localement. En cas d’activation de la sauvegarde cloud, l’adresse e-mail et l’identité Google sont utilisées pour créer et présenter le compte.</li>
         <li>Plantes, rappels, notes, événements de soin et photos ajoutés par l’utilisateur.</li>
-        <li>Position approximative, uniquement après autorisation, afin d’obtenir la météo locale. La position n’est pas enregistrée dans le compte Pousse.</li>
+        <li>Position approximative, uniquement après que l’utilisateur a activé la météo, afin d’obtenir les prévisions locales. La position n’est pas enregistrée dans le compte Pousse.</li>
+        <li>Photos choisies via le sélecteur du téléphone ou prises avec la caméra. Pousse n’accède pas à l’ensemble de la galerie.</li>
         <li>Informations techniques de diagnostic si Sentry est activé en production. Pousse désactive l’envoi d’informations personnelles par défaut.</li>
       </ul>
 
       <h2>Stockage et finalités</h2>
-      <p>Les données du compte sont stockées dans Supabase pour permettre la connexion et la synchronisation entre appareils. Une copie locale est conservée sur le téléphone pour que l’application reste utilisable sans réseau. Les données ne sont pas vendues et ne servent pas à la publicité.</p>
+      <p>Par défaut, les données sont enregistrées uniquement sur le téléphone. L’utilisateur peut choisir d’activer la sauvegarde cloud avec Google ; ses données sont alors stockées dans Supabase pour permettre leur récupération et leur synchronisation entre appareils. Les données ne sont pas vendues et ne servent pas à la publicité.</p>
 
       <h2>Services utilisés</h2>
       <ul>
-        <li><strong>Supabase :</strong> authentification, base de données et stockage des photos.</li>
-        <li><strong>Open-Meteo :</strong> prévisions météo à partir des coordonnées de l’appareil.</li>
+        <li><strong>Google :</strong> connexion facultative à la sauvegarde cloud.</li>
+        <li><strong>Supabase :</strong> authentification, base de données et stockage des photos lorsque la sauvegarde cloud est activée.</li>
+        <li><strong>Open-Meteo :</strong> prévisions météo à partir des coordonnées approximatives de l’appareil. Données météo : <a href="https://open-meteo.com/">Open-Meteo</a>.</li>
         <li><strong>Sentry :</strong> diagnostic des erreurs lorsqu’il est configuré pour la version distribuée.</li>
       </ul>
 
       <h2>Conservation et suppression</h2>
-      <p>Les données sont conservées tant que le compte existe. L’utilisateur peut supprimer son compte depuis <code>Réglages &gt; Données</code>. Cette action supprime le compte Supabase, les plantes, le journal et les photos cloud associées. Les copies locales sont ensuite effacées du téléphone.</p>
+      <p>Sans compte, les données restent sur le téléphone jusqu’à leur réinitialisation ou la désinstallation de l’application. Lorsque la sauvegarde cloud est activée, les données sont conservées tant que le compte existe. L’utilisateur peut supprimer son compte depuis <code>Réglages &gt; Données</code>. Cette action supprime le compte Supabase, les plantes, le journal et les photos cloud associées. Les copies locales sont ensuite effacées du téléphone.</p>
 
       <h2>Droits et contact</h2>
-      <p>L’utilisateur peut consulter, corriger ou supprimer ses données depuis l’application. Pour toute demande relative aux données personnelles, contacte l’éditeur à <a href="mailto:0xthomas.dev@gmail.com">0xthomas.dev@gmail.com</a>.</p>
+      <p>L’utilisateur peut consulter, corriger ou supprimer ses données depuis l’application, et lire cette politique depuis <code>Réglages &gt; Confidentialité</code>. Pour toute demande relative aux données personnelles, contacte l’éditeur à <a href="mailto:0xthomas.dev@gmail.com">0xthomas.dev@gmail.com</a>.</p>
     </main>
-
     <footer>© 2026 Pousse</footer>
   </body>
 </html>
